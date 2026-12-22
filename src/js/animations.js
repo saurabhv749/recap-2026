@@ -158,3 +158,158 @@ export function initSectionReveal() {
 
   elements.forEach(element => observer.observe(element));
 }
+
+export function initWordsInMotion() {
+  const section = document.querySelector('#voice-note');
+  if (!section) return;
+
+  const cells = Array.from(section.querySelectorAll('.voice-note__cell span'));
+  const notes = Array.from(section.querySelectorAll('.voice-note__note'));
+  const topics = [
+    'Subject–Verb Agreement',
+    'Articles',
+    'Plurals',
+    'Countable vs. Uncountable',
+    'Prepositions',
+    'Phrasal Verbs',
+    'Tenses',
+    'Stative Verbs',
+    'Modals',
+    'Gerund / Infinitive',
+    'Reported Speech',
+    'Causatives',
+    'Active–Passive Voice',
+    'Conditionals',
+    'Quantifiers',
+    'Subjunctive Mood',
+    'Natural Collocations',
+    'Preference',
+    'Non-rhoticity',
+    'Catenation',
+    'Intrusion',
+    'Elision',
+    'Assimilation',
+    'IPA'
+  ];
+  if (!cells.length || !notes.length) return;
+
+  let topicIndex = 0;
+  let previousCell = -1;
+  let wordTimer;
+  let swapTimer;
+  let noteTimer;
+  let initialized = false;
+  let isActive = false;
+
+  const showTopic = (cell, text, delay = 0, animate = true) => {
+    cell.textContent = text;
+    if (!animate) return;
+
+    cell.style.animationDelay = `${delay}ms`;
+    cell.classList.remove('is-leaving');
+    cell.classList.add('is-entering');
+    cell.onanimationend = () => {
+      cell.classList.remove('is-entering');
+      cell.style.animationDelay = '';
+      cell.onanimationend = null;
+    };
+  };
+
+  const seedGrid = (animate = true) => {
+    const positions = cells.map((_, index) => index);
+    for (let index = positions.length - 1; index > 0; index -= 1) {
+      const randomIndex = Math.floor(Math.random() * (index + 1));
+      [positions[index], positions[randomIndex]] = [positions[randomIndex], positions[index]];
+    }
+
+    positions.forEach((position, index) => {
+      showTopic(cells[position], topics[topicIndex], index * 120, animate);
+      topicIndex = (topicIndex + 1) % topics.length;
+    });
+    initialized = true;
+  };
+
+  const chooseCell = () => {
+    if (cells.length < 2) return 0;
+    let position;
+    do {
+      position = Math.floor(Math.random() * cells.length);
+    } while (position === previousCell);
+    previousCell = position;
+    return position;
+  };
+
+  const scheduleWord = () => {
+    if (!isActive) return;
+    wordTimer = window.setTimeout(() => {
+      const cell = cells[chooseCell()];
+      cell.classList.add('is-leaving');
+      swapTimer = window.setTimeout(() => {
+        if (!isActive) return;
+        showTopic(cell, topics[topicIndex]);
+        topicIndex = (topicIndex + 1) % topics.length;
+        scheduleWord();
+      }, 280);
+    }, 1500);
+  };
+
+  const scheduleNote = index => {
+    if (!isActive) return;
+    noteTimer = window.setTimeout(() => {
+      notes[index].classList.remove('is-active');
+      const nextIndex = (index + 1) % notes.length;
+      notes[nextIndex].classList.add('is-active');
+      scheduleNote(nextIndex);
+    }, 4200);
+  };
+
+  const start = () => {
+    if (isActive) return;
+    isActive = true;
+    section.classList.remove('is-paused');
+
+    if (!initialized) {
+      seedGrid();
+      notes[0].classList.add('is-active');
+    }
+
+    scheduleWord();
+    scheduleNote(notes.findIndex(note => note.classList.contains('is-active')));
+  };
+
+  const stop = () => {
+    isActive = false;
+    window.clearTimeout(wordTimer);
+    window.clearTimeout(swapTimer);
+    window.clearTimeout(noteTimer);
+    wordTimer = undefined;
+    swapTimer = undefined;
+    noteTimer = undefined;
+    section.classList.add('is-paused');
+    cells.forEach(cell => {
+      cell.classList.remove('is-entering', 'is-leaving');
+      cell.style.animationDelay = '';
+      cell.onanimationend = null;
+    });
+  };
+
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window)
+  ) {
+    seedGrid(false);
+    notes[0].classList.add('is-active');
+    section.classList.add('is-paused');
+    return;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      start();
+    } else {
+      stop();
+    }
+  }, { threshold: 0.2 });
+
+  observer.observe(section);
+}

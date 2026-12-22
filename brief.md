@@ -64,3 +64,4 @@ These two goals represent the personal and professional growth pillars of 2026. 
 - Label each line at its latest point with a larger pulsing marker instead of a separate legend.
 - Show a tooltip when a skill first reaches a new level; retain hover/focus tooltips on score points.
 - Use the sage, olive, violet, and cream light-section palette. Start line drawing and milestone walkthrough only when the chart enters the viewport.
+- After the chart, show a dark “work behind the numbers” vignette: rotate learning topics in order through six randomized grid cells and crossfade three personal notes. Pause both loops outside the viewport; show a static version for reduced motion.

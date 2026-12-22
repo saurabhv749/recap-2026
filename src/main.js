@@ -3,7 +3,12 @@ import './css/base.css';
 import './css/layout.css';
 import './css/components.css';
 import './css/animations.css';
-import { initHeroViewportAnimation, initParticleField, initSectionReveal } from './js/animations.js';
+import {
+  initHeroViewportAnimation,
+  initParticleField,
+  initSectionReveal,
+  initWordsInMotion
+} from './js/animations.js';
 import { initCEFRChart } from './js/charts.js';
 
 function parseCSV(text) {
@@ -43,5 +48,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroViewportAnimation();
   initParticleField();
   initSectionReveal();
+  initWordsInMotion();
   initCEFRChart();
 });

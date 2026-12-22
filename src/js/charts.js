@@ -218,9 +218,12 @@ export async function initCEFRChart() {
     });
   });
 
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
   const chartSection = document.querySelector('#cefr');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    chartSection.classList.add('is-visible');
+    return;
+  }
+
   if (!('IntersectionObserver' in window)) {
     chartSection.classList.add('is-visible');
     return;
