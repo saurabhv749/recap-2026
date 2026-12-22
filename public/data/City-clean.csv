@@ -1,0 +1,299 @@
+City,Active users,New users,lat,lon
+Council Bluffs,31,31,41.26,-95.86
+Falkenstein,22,22,47.45,15.68
+Bengaluru,20,19,12.97,77.59
+Chennai,19,18,13.09,80.28
+Hyderabad,18,18,25.40,68.38
+Ashburn,17,17,31.71,-83.65
+Cheney,16,16,37.63,-97.78
+Glenview,16,16,38.31,-85.65
+Lucknow,12,10,-37.82,147.65
+Delhi,11,11,32.46,-91.49
+London,11,11,35.33,-93.25
+Paris,9,9,42.23,-111.40
+Singapore,9,9,1.29,103.85
+Berlin,8,8,31.07,-83.62
+Los Angeles,8,8,-5.94,-77.01
+Pune,8,8,18.52,73.86
+Dhaka,7,7,23.71,90.41
+San Jose,7,5,32.82,-109.59
+Seoul,7,7,37.57,126.98
+Surat,7,6,21.20,72.83
+Varanasi,7,5,25.32,83.01
+Amsterdam,6,6,39.96,-82.38
+Butzbach,6,6,50.43,8.67
+Cheyenne,6,4,35.61,-99.67
+Holdorf,6,6,52.58,8.12
+Karachi,6,6,24.86,67.01
+Moses Lake,6,4,47.13,-119.28
+Ahmedabad,5,5,23.03,72.59
+North Charleston,5,5,32.85,-79.97
+Pimpri-Chinchwad,5,5,18.62,73.80
+Ankara,4,4,39.92,32.85
+Aspen,4,4,39.19,-106.82
+Bhopal,4,3,23.25,77.40
+Des Moines,4,2,47.40,-122.32
+Hamburg,4,4,44.73,-93.97
+Indore,4,4,22.72,75.83
+Kolkata,4,4,22.56,88.36
+Mumbai,4,4,19.07,72.88
+Mysuru,4,4,12.30,76.64
+Phoenix,4,2,41.61,-87.63
+Preston,4,4,38.71,-75.91
+Santiago,4,4,16.14,-93.02
+Titisee-Neustadt,4,4,47.92,8.19
+Vadodara,4,4,22.30,73.21
+Zhangjiajie,4,4,29.13,110.48
+Amman,3,3,31.96,35.95
+Antananarivo,3,3,-18.91,47.54
+Bandung,3,3,-6.92,107.61
+Bangkok,3,3,13.75,100.50
+Beijing,3,3,39.91,116.40
+Bhubaneswar,3,2,20.27,85.83
+Budenheim,3,3,50.02,8.17
+Chicago,3,1,41.85,-87.65
+Coimbatore,3,3,11.01,76.97
+Essen,3,3,52.72,7.94
+Frankfurt am Main,3,3,50.12,8.68
+Jaipur,3,3,26.92,75.79
+Kanpur,3,2,26.47,80.35
+Kaunas,3,3,54.90,23.91
+Lahore,3,3,31.56,74.35
+Minneapolis,3,1,39.12,-97.71
+New Delhi,3,3,28.62,77.21
+Noida,3,3,28.58,77.33
+Prague,3,3,35.49,-96.69
+Quezon City,3,3,14.65,121.05
+San Antonio,3,0,-14.28,-75.65
+Shanghai,3,3,31.22,121.46
+Agra,2,2,27.18,78.02
+Bhilai,2,2,21.21,81.43
+Boardman,2,2,45.84,-119.70
+Bucharest,2,2,44.43,26.11
+Budapest,2,2,47.50,19.04
+Cairo,2,2,40.83,-84.09
+Campinas,2,2,41.17,-8.65
+Colombo,2,2,-25.29,-49.22
+Columbus,2,2,41.94,-79.58
+Dhanbad,2,2,23.80,86.43
+Faisalabad,2,2,31.42,73.09
+Gilroy,2,2,37.01,-121.57
+Guangzhou,2,2,23.12,113.25
+Hangzhou,2,2,30.29,120.16
+Hanoi,2,2,21.02,105.84
+Ho Chi Minh City,2,2,10.82,106.63
+Istanbul,2,2,41.01,28.95
+Jabalpur,2,2,23.17,79.95
+Jamshedpur,2,2,22.80,86.19
+Kathmandu,2,2,27.70,85.32
+Kochi,2,2,33.55,133.53
+Kuala Lumpur,2,2,3.14,101.69
+Ludhiana,2,2,30.91,75.85
+Markham,2,2,28.96,-96.07
+Milan,2,2,32.02,-83.06
+Nagpur,2,2,21.15,79.08
+Oklahoma City,2,1,35.47,-97.52
+Orlando,2,2,28.54,-81.38
+Patna,2,2,55.36,-4.51
+Port Hadlock-Irondale,2,2,48.03,-122.79
+Prayagraj,2,0,25.44,81.84
+Rawalpindi,2,2,33.60,73.05
+Rhede,2,2,53.06,7.27
+Riyadh,2,2,24.69,46.72
+Sacramento,2,2,23.61,-100.67
+Shenzhen,2,2,22.18,111.12
+Sofia,2,2,42.70,23.32
+Strasbourg,2,2,48.58,7.75
+The Dalles,2,2,45.59,-121.18
+Thiruvananthapuram,2,2,8.49,76.95
+Turmalina,2,2,-20.05,-50.48
+Vijayawada,2,1,16.51,80.65
+Waitsburg,2,2,46.27,-118.15
+Abidjan,1,1,5.35,-4.00
+Addis Ababa,1,1,9.02,38.75
+Ahilyanagar,1,1,19.09,74.74
+Ahvaz,1,1,31.32,48.68
+Albany,1,0,43.96,-71.17
+Alexandria,1,1,40.09,-82.61
+Algiers,1,1,36.73,3.09
+Ambato,1,1,-12.75,-74.82
+American Fork,1,1,40.38,-111.80
+Ames,1,1,50.54,2.42
+Anaheim,1,1,33.84,-117.91
+Anand,1,1,22.55,72.96
+Anantapur,1,1,14.68,77.61
+Antigonish,1,1,45.62,-62.00
+Antofagasta,1,1,-23.65,-70.40
+Archbold,1,1,41.52,-84.31
+Arvada,1,1,39.80,-105.09
+Astana,1,1,51.18,71.45
+Athens,1,1,44.92,-69.67
+Auckland,1,1,-36.85,174.76
+Aulnay-sous-Bois,1,1,48.94,2.49
+Ayodhya,1,1,26.80,82.20
+Baghdad,1,1,33.34,44.40
+Baguio,1,1,16.42,120.59
+Ballerup,1,1,55.73,12.36
+Barra Bonita,1,1,-26.65,-53.44
+Basildon,1,0,51.57,0.46
+Beaurains,1,1,50.27,2.79
+Bekasi,1,1,-6.23,106.99
+Bern,1,1,46.95,7.45
+Boston,1,1,37.61,-75.84
+Bratislava,1,1,48.15,17.11
+Buenos Aires,1,1,18.94,-96.77
+Buffalo,1,1,40.88,-86.75
+Calabanga,1,1,13.71,123.21
+Camarillo,1,1,34.22,-119.04
+Catanzaro,1,1,38.88,16.60
+Caucaia,1,1,-3.74,-38.65
+Cebu City,1,1,10.32,123.89
+Chaksu,1,1,26.61,75.95
+Champaign,1,1,40.12,-88.24
+Chandigarh,1,1,23.50,91.34
+Chandrapur,1,1,21.71,83.23
+Changzhou,1,1,31.77,119.95
+Charleston,1,1,-34.92,138.90
+Chengdu,1,1,30.67,104.07
+Chernivtsi,1,1,48.54,28.12
+Chongqing,1,1,29.56,106.56
+Constantine,1,1,50.12,-5.18
+Cradley Heath,1,1,52.47,-2.08
+Crawley,1,1,51.11,-0.18
+Da Nang,1,1,16.07,108.22
+Dallas,1,1,41.34,-75.96
+Denton,1,1,35.63,-80.12
+Drancy,1,1,48.93,2.45
+Dubai,1,1,25.08,55.31
+Edinburgh,1,1,39.35,-85.97
+Eeklo,1,1,51.19,3.56
+Faridabad,1,1,28.41,77.31
+Fleurus,1,1,50.48,4.55
+Fort Worth,1,1,32.73,-97.32
+Franklin,1,1,39.62,-90.04
+Frauenfeld,1,1,47.56,8.90
+Frechen,1,1,50.91,6.81
+Fritzlar,1,1,51.13,9.28
+Gazipur,1,1,24.00,90.42
+Gdynia,1,1,54.52,18.53
+Germantown,1,1,42.13,-73.89
+Giroc,1,1,45.69,21.24
+Grand Prairie,1,1,32.75,-97.00
+Grozny,1,1,43.31,45.69
+Guntur,1,1,18.00,79.64
+Gurugram,1,1,28.46,77.03
+Gwalior,1,1,26.23,78.17
+Hagonoy,1,1,6.68,125.33
+Hamilton,1,1,39.13,-77.66
+Hanover,1,1,39.89,-96.88
+Harbin,1,1,45.75,126.65
+Hassan,1,1,13.01,76.10
+Helsinki,1,1,60.17,24.94
+Huddersfield,1,1,53.65,-1.78
+Idaho Springs,1,1,39.74,-105.51
+Igualada,1,1,41.58,1.62
+Incheon,1,1,37.46,126.71
+Isfahan,1,1,32.65,51.67
+Islamabad,1,1,33.72,73.04
+Jalandhar,1,1,31.33,75.58
+Jhelum,1,1,32.93,73.73
+Johor Bahru,1,1,1.47,103.76
+Kendall,1,1,-31.63,152.70
+Kharar,1,1,22.72,87.68
+Kigali,1,1,-1.95,30.06
+Kilmarnock,1,1,37.71,-76.38
+Kitengela,1,1,-1.48,36.96
+Koblenz,1,1,47.61,8.24
+Lakeside,1,1,41.54,-82.75
+Lanzhou,1,1,36.06,103.84
+Legnaro,1,1,45.34,11.96
+Leon,1,1,37.69,-96.78
+Libreville,1,1,0.39,9.45
+Lille,1,1,51.24,4.82
+Little Rock,1,1,47.87,-95.11
+Lyons,1,1,41.70,-84.07
+Madrid,1,0,44.75,-75.13
+Madukkarai,1,1,10.91,76.96
+Madurai,1,1,9.92,78.12
+Malappuram,1,1,11.04,76.08
+Manchester,1,1,43.16,-73.07
+Maracaibo,1,1,10.64,-71.61
+Mardan,1,1,34.20,72.05
+Medellin,1,1,11.13,123.96
+Meerut,1,1,28.98,77.71
+Menemen,1,1,38.61,27.07
+Montevideo,1,1,-6.62,-77.82
+Montreal,1,1,46.43,-90.25
+Munich,1,1,48.14,11.58
+Nanded,1,1,19.16,77.31
+Nantong,1,1,28.94,106.88
+Narnaul,1,1,28.04,76.11
+Nashik,1,1,20.00,73.79
+Nashville,1,1,45.52,-89.02
+New Haven,1,1,39.28,-84.74
+New Orleans,1,0,29.95,-90.08
+Nicosia,1,1,37.75,14.39
+Olive Branch,1,1,37.17,-89.35
+Osaka,1,1,34.69,135.50
+Paderno Dugnano,1,1,45.57,9.16
+Panipat,1,1,29.39,76.97
+Phnom Penh,1,1,11.56,104.92
+Pindamonhangaba,1,1,-22.92,-45.46
+Piscataway,1,1,40.50,-74.40
+Qinhuangdao,1,1,39.94,119.59
+Quetta,1,1,30.18,67.00
+Rahim Yar Khan,1,1,28.42,70.30
+Rajshahi,1,1,24.37,88.60
+Ranchi,1,1,23.34,85.31
+Rangpur,1,1,25.75,89.25
+Reutlingen,1,1,48.49,9.20
+Rewa,1,1,54.63,18.51
+Rivne,1,1,46.77,31.58
+Rochester Hills,1,1,42.66,-83.15
+Roodepoort,1,1,-26.16,27.87
+Samarkand,1,1,39.65,66.96
+San Bernardino,1,1,44.51,11.89
+San Diego,1,1,14.79,-89.78
+Santa Clara,1,1,25.81,-103.59
+Santiago del Estero,1,1,-27.80,-64.26
+Santo Domingo,1,1,22.10,-100.74
+Saskatoon,1,1,52.13,-106.67
+Sderot,1,1,31.52,34.60
+Semarang,1,1,-6.99,110.42
+Seri Kembangan,1,1,3.03,101.72
+Seville,1,1,29.32,-81.49
+Shimla,1,1,31.10,77.17
+Sitapur,1,1,22.78,83.50
+Sorocaba,1,1,-23.50,-47.46
+Stephens City,1,1,39.08,-78.22
+Sukkur,1,1,27.70,68.86
+Suzhou,1,1,33.64,116.98
+Sylhet,1,1,24.90,91.87
+Talavera,1,1,-13.65,-73.43
+Tbilisi,1,1,41.69,44.83
+Tehran,1,1,35.69,51.42
+The Hague,1,1,52.08,4.30
+Thrissur,1,1,10.52,76.22
+Tiruchirappalli,1,1,10.82,78.70
+Tonk,1,1,26.17,75.79
+Tunis,1,1,36.82,10.17
+Turany,1,1,49.12,19.04
+Ujjain,1,0,23.18,75.78
+Ulhasnagar,1,1,19.22,73.15
+Union,1,1,42.23,-88.54
+Vancouver,1,1,45.64,-122.66
+Vidisha,1,1,23.53,77.81
+Vienna,1,1,44.53,-69.98
+Villeurbanne,1,1,45.77,4.88
+Wah,1,1,5.22,-4.23
+Warangal,1,1,18.00,79.58
+Warrington,1,1,30.38,-87.27
+Warsaw,1,1,44.25,-93.39
+Wesel,1,1,51.67,6.62
+Wuhan,1,1,30.58,114.27
+Xuzhou,1,1,34.20,117.28
+Yakima,1,1,46.60,-120.51
+Yantai,1,1,30.15,107.32
+Yogyakarta,1,1,-7.80,110.36
+Zagreb,1,1,45.81,15.98
+Bahadurgarh,0,0,28.69,76.94
