@@ -1,16 +1,21 @@
-import anime from 'animejs';
+import './css/variables.css';
+import './css/base.css';
+import './css/layout.css';
+import './css/components.css';
+import './css/animations.css';
+import { initYearReveal, initParticleField } from './js/animations.js';
 
-// Simple CSV Parser
 function parseCSV(text) {
   const lines = text.trim().split('\n');
-  const headers = lines[0].split(',').map(h => h.trim());
+  const headers = lines[0].split(',').map(header => header.trim());
+
   return lines.slice(1).map(line => {
-    const values = line.split(',').map(v => v.trim());
-    let obj = {};
-    headers.forEach((h, i) => {
-      obj[h] = values[i];
+    const values = line.split(',').map(value => value.trim());
+    const row = {};
+    headers.forEach((header, index) => {
+      row[header] = values[index];
     });
-    return obj;
+    return row;
   });
 }
 
@@ -23,15 +28,17 @@ async function loadData() {
       fetch('/data/CEFR-Score.csv')
     ]);
 
-    const countries = parseCSV(await countryRes.text());
-    const cities = parseCSV(await cityRes.text());
-    const languages = parseCSV(await langRes.text());
-    const cefrScores = parseCSV(await cefrRes.text());
-
-  } catch (err) {
-    console.error('Error loading 2026 recap data:', err);
+    parseCSV(await countryRes.text());
+    parseCSV(await cityRes.text());
+    parseCSV(await langRes.text());
+    parseCSV(await cefrRes.text());
+  } catch (error) {
+    console.error('Error loading 2026 recap data:', error);
   }
 }
 
-
-document.addEventListener('DOMContentLoaded', loadData);
+document.addEventListener('DOMContentLoaded', () => {
+  loadData();
+  initYearReveal();
+  initParticleField();
+});

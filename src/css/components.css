@@ -1,0 +1,102 @@
+.resolutions {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 58%;
+  margin-top: 58px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.resolution {
+  min-height: 106px;
+  display: grid;
+  grid-template-columns: 42px 1fr 44px;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px 14px 0;
+}
+
+.resolution + .resolution {
+  border-left: 1px solid var(--line);
+  padding-left: 18px;
+}
+
+.resolution__number {
+  align-self: start;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  padding-top: 5px;
+}
+
+.resolution__label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  letter-spacing: 0.16em;
+}
+
+.resolution h2 {
+  margin: 0;
+  font-size: clamp(14px, 1.25vw, 18px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.resolution__status {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #3f3f46;
+  border-radius: 50%;
+}
+
+.resolution__ring {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--yellow);
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(255, 243, 176, 0.25);
+}
+
+.resolution__status--done {
+  border-color: var(--sage);
+  background: var(--sage);
+  color: var(--ink);
+}
+
+.resolution__status svg {
+  width: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 20;
+  stroke-dashoffset: 20;
+  animation: check-in 700ms 1.8s cubic-bezier(.16, 1, .3, 1) forwards;
+}
+
+@media (max-width: 900px) {
+  .resolutions {
+    grid-column: 1;
+    grid-row: 4;
+    width: 100%;
+    margin-top: 38px;
+  }
+}
+
+@media (max-width: 560px) {
+  .resolutions { grid-template-columns: 1fr; }
+  .resolution { min-height: 92px; }
+  .resolution + .resolution {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-left: 0;
+  }
+}
