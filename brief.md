@@ -1,0 +1,56 @@
+# 2026 Personal Year Review - Brief Document
+
+This brief document tracks the core sections and narrative direction for the 2026 Personal Year Review web experience.
+
+---
+
+## 1. Hero - What This Page Is About
+
+**Selected Concept: Scramble-Text Year Reveal**
+
+- Large-scale typography headline displaying **"2026"** with a scramble-text/typewriter reveal animation
+- Subtle background layer: floating particle field or minimal grid canvas
+- Animation powered by **animejs** using `scrambleText` for the year (numbers mode, controlled settleRate)
+- Frames 2026 as an "epoch" — not just a calendar year
+- Secondary tagline describing the year's scope
+
+**AnimeJS implementation reference:**
+
+```js
+import { scrambleText, animate } from 'animejs';
+
+animate(target, { innerHTML: scrambleText(
+{
+  text: '2026',
+  chars: "numbers",
+  settleRate: 10,
+}
+) });
+```
+
+
+---
+
+## 2. Why/How It Started - New Year's Resolutions & Major Goals
+
+**The Setup (New Year's Resolution):**
+At the start of 2026, I set two major goals that would define the year's direction and purpose:
+
+**Major Goal 1: Become Fluent in English Speaking**
+- Targeted improving English speaking skills through consistent practice
+- Immersion through media, conversation, and deliberate language exercises
+- Measured progress through regular self-assessment and real-world usage
+
+**Major Goal 2: Get a Remote Job**
+- Set as a career pivot goal to transition to remote work
+- Focused on building remote-ready skills, portfolio, and job search strategy
+- **Result: Achieved** - This goal was successfully accomplished during the year
+
+**Narrative Connection:**
+These two goals represent the personal and professional growth pillars of 2026. The English fluency goal speaks to communication skills and personal development, while the remote job goal represents career transformation and lifestyle change. Together, they frame the year as a period of intentional growth, skill-building, and achieving meaningful milestones.
+
+**How This Shaped the Year:**
+- Time was allocated weekly toward English practice and language immersion
+- Job search was treated as a project with milestones, applications, and interviews
+- Both goals required discipline, consistency, and stepping out of comfort zones
+- The achievement of the remote job goal provided new opportunities and perspectives that influenced the rest of the year's projects and experiences
