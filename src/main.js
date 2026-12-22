@@ -3,7 +3,7 @@ import './css/base.css';
 import './css/layout.css';
 import './css/components.css';
 import './css/animations.css';
-import { initYearReveal, initParticleField } from './js/animations.js';
+import { initYearReveal, initParticleField, initSectionReveal } from './js/animations.js';
 
 function parseCSV(text) {
   const lines = text.trim().split('\n');
@@ -41,4 +41,5 @@ document.addEventListener('DOMContentLoaded', () => {
   loadData();
   initYearReveal();
   initParticleField();
+  initSectionReveal();
 });
