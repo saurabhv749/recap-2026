@@ -3,7 +3,8 @@ import './css/base.css';
 import './css/layout.css';
 import './css/components.css';
 import './css/animations.css';
-import { initYearReveal, initParticleField, initSectionReveal } from './js/animations.js';
+import { initHeroViewportAnimation, initParticleField, initSectionReveal } from './js/animations.js';
+import { initCEFRChart } from './js/charts.js';
 
 function parseCSV(text) {
   const lines = text.trim().split('\n');
@@ -39,7 +40,8 @@ async function loadData() {
 
 document.addEventListener('DOMContentLoaded', () => {
   loadData();
-  initYearReveal();
+  initHeroViewportAnimation();
   initParticleField();
   initSectionReveal();
+  initCEFRChart();
 });

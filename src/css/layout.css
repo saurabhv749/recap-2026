@@ -43,6 +43,10 @@
   border-radius: 999px;
   background: rgba(10, 10, 10, 0.68);
   backdrop-filter: blur(14px);
+  opacity: 0;
+}
+
+.hero.is-visible .nav {
   animation: nav-in 900ms cubic-bezier(.16, 1, .3, 1) both;
 }
 
@@ -93,6 +97,9 @@
   border-radius: 50%;
   background: var(--sage);
   box-shadow: 0 0 14px rgba(167, 201, 87, 0.9);
+}
+
+.hero.is-visible .nav__pulse {
   animation: pulse 2s ease-out infinite;
 }
 
@@ -235,6 +242,9 @@
 .hero__scroll-arrow {
   color: var(--paper);
   font-size: 15px;
+}
+
+.hero.is-visible .hero__scroll-arrow {
   animation: arrow-down 1.8s ease-in-out infinite;
 }
 
@@ -427,6 +437,154 @@
   color: #777d69;
 }
 
+.cefr {
+  min-height: 100svh;
+  padding: 48px max(32px, calc((100vw - 1180px) / 2)) 36px;
+  background: #b9c6a3;
+  color: #283618;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  overflow: hidden;
+}
+
+.cefr__header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 36px;
+  border-bottom: 1px solid rgba(40, 54, 24, 0.24);
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+}
+
+.cefr__header p {
+  margin: 0;
+}
+
+.cefr__rule {
+  height: 1px;
+  background: rgba(40, 54, 24, 0.24);
+}
+
+.cefr__intro {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  align-items: end;
+  gap: 32px;
+  padding: 38px 0 24px;
+}
+
+.cefr__kicker {
+  margin: 0 0 10px;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+}
+
+.cefr__title {
+  margin: 0;
+  font-family: "Unbounded", "Arial Black", sans-serif;
+  font-size: clamp(60px, 7vw, 104px);
+  line-height: 0.82;
+  letter-spacing: -0.085em;
+  text-transform: uppercase;
+}
+
+.cefr__title span {
+  color: #8338ec;
+  font-size: 0.58em;
+  letter-spacing: -0.055em;
+  -webkit-text-stroke: 1px #283618;
+  -webkit-text-fill-color: transparent;
+}
+
+.cefr__summary {
+  margin: 0 0 5px;
+  max-width: 300px;
+  justify-self: end;
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.65;
+}
+
+.cefr__chart-wrap {
+  position: relative;
+  min-height: 420px;
+  border-top: 1px solid rgba(40, 54, 24, 0.24);
+  border-bottom: 1px solid rgba(40, 54, 24, 0.24);
+}
+
+.cefr__chart {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  overflow: visible;
+}
+
+.cefr__tooltip {
+  position: absolute;
+  z-index: 8;
+  width: 154px;
+  transform: translate(-50%, calc(-100% - 18px));
+  padding: 12px 13px;
+  border: 1px solid rgba(244, 244, 245, 0.16);
+  background: #283618;
+  color: #f4f4f5;
+  box-shadow: 0 16px 36px rgba(40, 54, 24, 0.16);
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5px 12px;
+  font-family: "DM Mono", monospace;
+}
+
+.cefr__tooltip span {
+  grid-column: 1 / -1;
+  color: #cbd4bd;
+  font-size: 8px;
+  letter-spacing: 0.08em;
+}
+
+.cefr__tooltip strong {
+  font-size: 24px;
+}
+
+.cefr__tooltip em {
+  align-self: end;
+  color: #fff3b0;
+  font-size: 8px;
+  font-style: normal;
+  line-height: 1.35;
+  text-align: right;
+}
+
+.cefr__tooltip--speaking strong { color: #dca2a3; }
+.cefr__tooltip--writing strong { color: #fff3b0; }
+.cefr__tooltip--core strong { color: #b9a1e6; }
+
+.cefr__footer {
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 120px 1fr 180px;
+  align-items: end;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(40, 54, 24, 0.24);
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+}
+
+.cefr__footer p {
+  margin: 0;
+}
+
+.cefr__footer strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+}
+
 @media (max-width: 900px) {
   .nav { left: 18px; right: 18px; }
   .nav__name { display: none; }
@@ -467,6 +625,19 @@
   }
   .why__footer {
     grid-template-columns: 140px 1fr 50px;
+  }
+  .cefr {
+    padding: 32px 18px;
+  }
+  .cefr__intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .cefr__summary {
+    justify-self: start;
+  }
+  .cefr__footer {
+    grid-template-columns: 100px 1fr 140px;
   }
 }
 
@@ -517,5 +688,27 @@
   }
   .why__footer p:first-child {
     display: none;
+  }
+  .cefr__header {
+    grid-template-columns: auto 1fr;
+  }
+  .cefr__header p:last-child {
+    display: none;
+  }
+  .cefr__intro {
+    padding: 32px 0 20px;
+  }
+  .cefr__title {
+    font-size: clamp(58px, 18vw, 82px);
+  }
+  .cefr__chart-wrap,
+  .cefr__chart {
+    min-height: 360px;
+  }
+  .cefr__tooltip {
+    width: 132px;
+  }
+  .cefr__footer {
+    grid-template-columns: 74px 1fr 104px;
   }
 }

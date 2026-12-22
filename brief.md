@@ -54,3 +54,13 @@ These two goals represent the personal and professional growth pillars of 2026. 
 - Job search was treated as a project with milestones, applications, and interviews
 - Both goals required discipline, consistency, and stepping out of comfort zones
 - The achievement of the remote job goal provided new opportunities and perspectives that influenced the rest of the year's projects and experiences
+
+---
+
+## 3. CEFR Score Progress
+
+- Plot monthly Core, Speaking, and Writing scores from `public/data/CEFR-Score.csv`; show months only, not exact dates.
+- Use a 300–600 chart scale. Mark 300+ as B1 and 400+ as B2 Upper Intermediate.
+- Label each line at its latest point with a larger pulsing marker instead of a separate legend.
+- Show a tooltip when a skill first reaches a new level; retain hover/focus tooltips on score points.
+- Use the sage, olive, violet, and cream light-section palette. Start line drawing and milestone walkthrough only when the chart enters the viewport.

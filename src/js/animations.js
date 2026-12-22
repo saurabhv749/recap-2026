@@ -31,6 +31,8 @@ export function initParticleField() {
   let width = 0;
   let height = 0;
   let particles = [];
+  let frameId = null;
+  let isActive = false;
 
   function resize() {
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
@@ -51,6 +53,11 @@ export function initParticleField() {
   }
 
   function draw() {
+    if (!isActive) {
+      frameId = null;
+      return;
+    }
+
     context.clearRect(0, 0, width, height);
 
     particles.forEach((particle, index) => {
@@ -82,12 +89,53 @@ export function initParticleField() {
       });
     });
 
-    requestAnimationFrame(draw);
+    frameId = requestAnimationFrame(draw);
   }
 
   resize();
-  draw();
   window.addEventListener('resize', resize);
+
+  const hero = document.querySelector('.hero');
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries[0].isIntersecting;
+    isActive = visible;
+
+    if (visible && !frameId) {
+      draw();
+    } else if (!visible && frameId) {
+      cancelAnimationFrame(frameId);
+      frameId = null;
+      context.clearRect(0, 0, width, height);
+    }
+  }, { threshold: 0.08 });
+
+  if (hero) observer.observe(hero);
+}
+
+export function initHeroViewportAnimation() {
+  const hero = document.querySelector('.hero');
+  if (!hero) return;
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    hero.classList.add('is-visible');
+    initYearReveal();
+    return;
+  }
+
+  if (!('IntersectionObserver' in window)) {
+    hero.classList.add('is-visible');
+    initYearReveal();
+    return;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting) return;
+    hero.classList.add('is-visible');
+    initYearReveal();
+    observer.disconnect();
+  }, { threshold: 0.08 });
+
+  observer.observe(hero);
 }
 
 export function initSectionReveal() {
