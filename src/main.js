@@ -11,7 +11,8 @@ import {
   initAgentTerminal,
   initHarnessFlow,
   initWordsInMotion,
-  initDecemberBreath
+  initDecemberBreath,
+  initYoutubeRecap
 } from './js/animations.js';
 import { initCEFRChart } from './js/charts.js';
 import { initDiscovery } from './js/discovery.js';
@@ -115,5 +116,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initHarnessFlow();
   initWordsInMotion();
   initDecemberBreath();
+  initYoutubeRecap();
   initCEFRChart();
 });

@@ -510,3 +510,37 @@ export function initDecemberBreath() {
 
   observer.observe(section);
 }
+
+export function initYoutubeRecap() {
+  const section = document.querySelector('#youtube-recap');
+  if (!section) return;
+
+  const gallery = section.querySelector('.youtube-recap__gallery');
+  const cards = Array.from(section.querySelectorAll('.youtube-recap__card'));
+  if (!gallery || !cards.length) return;
+
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window)
+  ) return;
+
+  cards.forEach(card => card.classList.add('is-pending'));
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.target === section) {
+        section.classList.toggle('is-snowing', entry.isIntersecting);
+        return;
+      }
+
+      if (!entry.isIntersecting) return;
+
+      const card = entry.target;
+      observer.unobserve(card);
+      card.classList.remove('is-pending');
+      card.classList.add('is-entering');
+    });
+  }, { threshold: 0.04 });
+
+  observer.observe(section);
+  cards.forEach(card => observer.observe(card));
+}
