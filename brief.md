@@ -136,3 +136,23 @@ Show four builds from the June–July stretch: Aura-TTS, Kalpana-256, bucket t2i
 - Use compact project-type labels and maintain clear contrast and readable text.
 - Stack cards on narrow screens.
 - Keep descriptions as editable placeholders until final project copy is supplied.
+
+---
+
+## 7. The Offer - August
+
+**Selected Concept: A Signal from Project to Role**
+
+Tell the pivotal sequence from the public GitHub project to a direct founder outreach, a short interview, and the AI Integration Engineer role.
+
+**Timeline:**
+- **24 August:** A Noida-based founder reaches out directly on GitHub after seeing the Supertone voice-clone project.
+- **26 August:** A quick 15-minute interview.
+- **Outcome:** AI Integration Engineer.
+
+**Visual and motion direction:**
+- Keep this section light, using a warm paper/apricot background with ink-dark text and coral/gold accents.
+- Use a bold oversized headline, existing display/mono font pairing, and a custom SVG signal illustration linking repo → message → role.
+- Animate the signal drawing, timeline line, and event markers only when the section enters view.
+- Emphasize the role in a bright outcome card; avoid adding unprovided claims or dates.
+- Keep the story legible on mobile and provide a complete static presentation for reduced-motion preferences.
