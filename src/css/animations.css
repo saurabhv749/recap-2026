@@ -49,6 +49,12 @@
   50% { transform: scale(1.015); }
 }
 
+@keyframes discovery-snowfall {
+  to {
+    background-position: 0 160px, 40px 240px, 90px 190px;
+  }
+}
+
 @keyframes pulse {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.45; transform: scale(0.72); }
@@ -174,6 +180,20 @@
   .december__orbit {
     animation: none !important;
     transform: none;
+  }
+
+  .discovery__snow {
+    animation: none !important;
+  }
+
+  .discovery.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .discovery__snow {
+    animation: none !important;
   }
 }
 

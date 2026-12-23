@@ -227,3 +227,24 @@ Close the year on the ongoing effort to build streams of income: marketing Paper
 - Highlight the 600-email and 3M-token efforts; show Papertrail marketing and Agentic Studio development as distinct, ongoing efforts and include the Wellfound opportunity search.
 - Animate the circle only while the section is visible; pause it off-screen and keep it still for reduced-motion preferences.
 - Keep all copy visible and stack the layout on narrow screens.
+
+---
+
+## 12. Discovery - Global Portfolio Visits
+
+**Selected Concept: A Snowfall of Signals**
+
+Use the portfolio analytics country, city, and language CSVs to show where visits came from. The language report contains 13 browser-language groups and 922 active-user records; English is 820 (88.9%), Chinese 32 (3.5%), Spanish 18 (2.0%), Portuguese 14 (1.5%), French 12 (1.3%), and the remaining eight groups total 26 (2.8%). These are browser-language categories, not nationality or mother-tongue data.
+
+**Language breakdown recommendation:**
+- Use a ranked horizontal bar list with percentage visible alongside each label.
+- Keep the top five language groups separate and combine the remaining eight as **Other** so small values remain readable.
+- Reveal exact active/new-user counts and share in hover and keyboard-focus tooltips.
+- Keep country flags associated only with the separate country report; the CSVs do not connect individual language groups to countries.
+
+**Visual and interaction direction:**
+- Use a deep winter-night blue canvas, icy highlights, and restrained falling-snow texture.
+- Split the content into two responsive panels: language breakdown and an interactive globe with city markers, plus prominent flags and active-user counts for leading countries.
+- Allow globe rotation by pointer drag and keyboard-operable controls; let a city marker reveal its name and reported active-user count.
+- Label country/city values as analytics active users, not total visits. The country/language CSV totals differ, and city coordinates may be approximate.
+- Pause snow outside the viewport and keep the panel static for reduced-motion preferences.

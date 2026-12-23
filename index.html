@@ -833,6 +833,89 @@
       </div>
     </footer>
   </section>
+  <section class="discovery section-reveal" id="discovery" aria-labelledby="discovery-title">
+    <div class="discovery__snow" aria-hidden="true"></div>
+    <header class="discovery__header">
+      <p>12 / DISCOVERY</p>
+      <div class="discovery__rule" aria-hidden="true"></div>
+      <p>WINTER / THE WORK TRAVELS</p>
+    </header>
+
+    <div class="discovery__intro">
+      <div>
+        <p class="discovery__kicker">A SMALL WINDOW INTO A BIG WORLD</p>
+        <h2 class="discovery__title" id="discovery-title">Somewhere,<br /><span>out there.</span></h2>
+      </div>
+      <p class="discovery__summary">
+        Projects made here found their way to people around the world.
+        A look at the browser languages and places in the visit data.
+      </p>
+    </div>
+
+    <div class="discovery__panels">
+      <article class="discovery__panel discovery__languages" aria-labelledby="discovery-language-title">
+        <header class="discovery__panel-header">
+          <div>
+            <p class="discovery__panel-kicker">01 / LANGUAGE</p>
+            <h3 id="discovery-language-title">Browser language</h3>
+          </div>
+          <span class="discovery__panel-mark" id="discovery-language-count">—</span>
+        </header>
+
+        <p class="discovery__language-note">The language preference reported by visitors' browsers—not a measure of nationality.</p>
+        <div class="discovery__language-feature" id="discovery-language-feature" aria-live="polite">
+          <span>LEADING LANGUAGE</span>
+          <strong id="discovery-language-leader">Loading…</strong>
+          <em id="discovery-language-share">—</em>
+        </div>
+        <p class="discovery__loading" id="discovery-status" role="status">Loading visit data…</p>
+        <div class="discovery__language-list" id="discovery-languages" aria-label="Language shares"></div>
+        <p class="discovery__panel-footnote">
+          Hover or focus a row for its exact share and user counts. Small language groups are combined as “Other.”
+        </p>
+      </article>
+
+      <article class="discovery__panel discovery__globe-panel" aria-labelledby="discovery-globe-title">
+        <header class="discovery__panel-header">
+          <div>
+            <p class="discovery__panel-kicker">02 / PLACE</p>
+            <h3 id="discovery-globe-title">A world of visits</h3>
+          </div>
+          <span class="discovery__panel-mark" id="discovery-country-count">—</span>
+        </header>
+
+        <div class="discovery__globe-stage">
+          <div class="discovery__globe-controls" role="group" aria-label="Rotate globe">
+            <button type="button" class="discovery__rotate" data-rotate="-30" aria-label="Rotate globe west">←</button>
+            <span>DRAG OR USE ARROWS</span>
+            <button type="button" class="discovery__rotate" data-rotate="30" aria-label="Rotate globe east">→</button>
+          </div>
+          <canvas class="discovery__globe" id="discovery-globe" width="520" height="390" tabindex="0"
+            role="application" aria-label="Interactive globe showing cities with reported portfolio visits">
+            Interactive globe showing cities with reported portfolio visits. WebGL2 is required.
+          </canvas>
+          <div class="discovery__city-detail" id="discovery-city-detail" aria-live="polite">
+            <span class="discovery__city-label">SELECT A CITY</span>
+            <strong id="discovery-city-name">Rotate the globe or choose a glowing point</strong>
+            <span id="discovery-city-users"></span>
+          </div>
+        </div>
+
+        <div class="discovery__countries">
+          <div class="discovery__countries-heading">
+            <span>COUNTRIES WITH THE MOST ACTIVE USERS</span>
+            <span>ACTIVE USERS</span>
+          </div>
+          <ol class="discovery__country-list" id="discovery-countries" aria-label="Top countries"></ol>
+        </div>
+        <p class="discovery__panel-footnote">
+          City points use the supplied analytics coordinates; locations may be approximate. Country and language reports are separate totals.
+        </p>
+      </article>
+    </div>
+
+    <p class="discovery__source">SOURCE / PORTFOLIO ANALYTICS · ACTIVE USERS AS REPORTED</p>
+  </section>
   <script type="module" src="/src/main.js"></script>
 </body>
 

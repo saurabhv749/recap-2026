@@ -8,7 +8,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "animejs": "^5.1.0"
+    "animejs": "^5.1.0",
+    "globedots": "^0.1.1"
   },
   "devDependencies": {
     "vite": "^8.4.5"
