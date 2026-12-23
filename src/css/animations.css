@@ -40,6 +40,10 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes papertrail-digit-in {
+  to { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
 @keyframes pulse {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.45; transform: scale(0.72); }
@@ -142,6 +146,18 @@
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .papertrail.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .papertrail__digit > span {
+    opacity: 1;
+    transform: none;
+    animation: none !important;
   }
 }
 

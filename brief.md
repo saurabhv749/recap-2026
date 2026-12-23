@@ -185,3 +185,26 @@ Extend the September agent and context-engineering story with a deeper focus on 
 - Show a clean four-node SVG flow diagram: Prompt → Context → Tool → Output.
 - Animate small dots along the connecting paths while the diagram is in view; pause them off-screen and keep a static flow for reduced motion.
 - Keep each node labeled and understandable on narrow screens.
+
+---
+
+## 10. Papertrail - November
+
+**Selected Concept: The $0.00007 Invoice**
+
+Introduce Papertrail, a local-first AI tool that reads PDF bills and invoices, extracts their fields, checks the math, and exports clean Excel files. It runs on the user's PC with their choice of AI model; with a locally running vLLM server, the workflow can stay fully local.
+
+**Product details:**
+- Hero stat: **$0.00007 per PDF invoice.**
+- Offer a 15-day free trial, followed by a one-time **$5** license fee.
+- Make clear that fully local processing is available when connected to a local vLLM server; don't imply every model setup is local.
+
+**Visual and motion direction:**
+- Use a warm paper-toned canvas with ink-dark text and restrained green accents, echoing the product's document workflow.
+- Make **$0.00007** the oversized hero element. Reveal its digits with a kinetic roll or scramble when the section enters view, then settle on the exact value.
+- Show the product flow as PDF → extracted fields → checked totals → Excel, with a compact sample of invoice fields.
+- Present the trial and one-time license in a clear, secondary pricing line.
+- Keep the final stat and product flow visible without animation for reduced-motion preferences; stack the layout on narrow screens.
+- Continue the section with two clearly marked work-in-progress project cards:
+  - **bank-statement-parser:** a universal bank-statement parser, following the invoice-parser approach.
+  - **Accounting Buddy:** an AI-assisted balance sheet and income statement generator.
