@@ -8,6 +8,7 @@ import {
   initParticleField,
   initSectionReveal,
   initRepoInteractions,
+  initAgentTerminal,
   initWordsInMotion
 } from './js/animations.js';
 import { initCEFRChart } from './js/charts.js';
@@ -50,6 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initParticleField();
   initSectionReveal();
   initRepoInteractions();
+  initAgentTerminal();
   initWordsInMotion();
   initCEFRChart();
 });

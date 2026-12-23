@@ -122,6 +122,21 @@
     transform: none;
     transition: none;
   }
+
+  .agents.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .agent-terminal__line {
+    opacity: 1;
+    transition: none;
+  }
+
+  .agent-terminal__cursor {
+    animation: none !important;
+  }
 }
 
 @keyframes cefr-draw {
@@ -165,4 +180,8 @@
 @keyframes offer-spark-in {
   from { opacity: 0; transform: scale(0.35) rotate(-35deg); }
   to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+@keyframes agent-cursor-blink {
+  to { visibility: hidden; }
 }

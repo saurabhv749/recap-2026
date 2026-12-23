@@ -218,6 +218,88 @@ export function initRepoInteractions() {
   });
 }
 
+export function initAgentTerminal() {
+  const section = document.querySelector('#browser-agents');
+  const terminal = section && section.querySelector('.agent-terminal');
+  const lines = terminal && Array.from(terminal.querySelectorAll('.agent-terminal__line'));
+  if (!section || !terminal || !lines || !lines.length) return;
+
+  const outputs = lines.map(line => line.querySelector('.agent-terminal__output'));
+  if (outputs.some(output => !output)) return;
+
+  const showStaticTranscript = () => {
+    outputs.forEach(output => {
+      output.textContent = output.dataset.text || '';
+    });
+    terminal.classList.add('is-complete', 'is-paused');
+  };
+
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window)
+  ) {
+    showStaticTranscript();
+    return;
+  }
+
+  let lineIndex = 0;
+  let characterIndex = 0;
+  let isActive = false;
+  let isComplete = false;
+  let timer;
+
+  const typeNextCharacter = () => {
+    if (!isActive || isComplete) return;
+
+    const line = lines[lineIndex];
+    const output = outputs[lineIndex];
+    const text = output.dataset.text || '';
+
+    if (characterIndex < text.length) {
+      output.textContent += text.charAt(characterIndex);
+      characterIndex += 1;
+      timer = window.setTimeout(typeNextCharacter, characterIndex === text.length ? 300 : 28);
+      return;
+    }
+
+    line.classList.remove('is-active');
+    lineIndex += 1;
+    characterIndex = 0;
+    if (lineIndex === lines.length) {
+      isComplete = true;
+      terminal.classList.add('is-complete');
+      return;
+    }
+
+    lines[lineIndex].classList.add('is-active');
+    timer = window.setTimeout(typeNextCharacter, 230);
+  };
+
+  const start = () => {
+    if (isActive || isComplete) return;
+    isActive = true;
+    terminal.classList.remove('is-paused');
+    lines[lineIndex].classList.add('is-active');
+    timer = window.setTimeout(typeNextCharacter, 180);
+  };
+
+  const pause = () => {
+    isActive = false;
+    window.clearTimeout(timer);
+    terminal.classList.add('is-paused');
+  };
+
+  const observer = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      start();
+    } else {
+      pause();
+    }
+  }, { threshold: 0.1 });
+
+  observer.observe(section);
+}
+
 export function initWordsInMotion() {
   const section = document.querySelector('#voice-note');
   if (!section) return;

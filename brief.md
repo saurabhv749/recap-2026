@@ -156,3 +156,18 @@ Tell the pivotal sequence from the public GitHub project to a direct founder out
 - Animate the signal drawing, timeline line, and event markers only when the section enters view.
 - Emphasize the role in a bright outcome card; avoid adding unprovided claims or dates.
 - Keep the story legible on mobile and provide a complete static presentation for reduced-motion preferences.
+
+---
+
+## 8. Browser-Native Agents - September
+
+**Selected Concept: Simulated Browser Agent Walkthrough**
+
+Show how a deep dive into smol-agents and context engineering led to InEx: a PWA expense tracker with an in-browser JavaScript and Gemini API coding agent, built without a heavy backend.
+
+**Visual and interaction direction:**
+- Keep the section light with a pale lavender canvas and an inset browser-style terminal panel.
+- Label the terminal clearly as a simulated walkthrough, not a live session.
+- Type the conceptual flow into the terminal when it enters view; pause typing when the section leaves view.
+- Include a static, accessible transcript and show all lines immediately for reduced-motion preferences or when viewport observation is unavailable.
+- Stack the content and terminal panel on narrow screens.
