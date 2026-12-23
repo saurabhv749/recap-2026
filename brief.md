@@ -171,3 +171,17 @@ Show how a deep dive into smol-agents and context engineering led to InEx: a PWA
 - Type the conceptual flow into the terminal when it enters view; pause typing when the section leaves view.
 - Include a static, accessible transcript and show all lines immediately for reduced-motion preferences or when viewport observation is unavailable.
 - Stack the content and terminal panel on narrow screens.
+
+---
+
+## 9. Harnesses & Orchestration - October
+
+**Selected Concept: Prompt → Context → Tool → Output**
+
+Extend the September agent and context-engineering story with a deeper focus on the harness and workflow surrounding an agent.
+
+**Visual and motion direction:**
+- Continue the light lavender palette and typography from the Browser-Native Agents section.
+- Show a clean four-node SVG flow diagram: Prompt → Context → Tool → Output.
+- Animate small dots along the connecting paths while the diagram is in view; pause them off-screen and keep a static flow for reduced motion.
+- Keep each node labeled and understandable on narrow screens.

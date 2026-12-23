@@ -137,6 +137,12 @@
   .agent-terminal__cursor {
     animation: none !important;
   }
+
+  .harness.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 @keyframes cefr-draw {

@@ -300,6 +300,47 @@ export function initAgentTerminal() {
   observer.observe(section);
 }
 
+export function initHarnessFlow() {
+  const section = document.querySelector('#agent-harness');
+  const svg = section && section.querySelector('.harness__paths');
+  if (!section || !svg) return;
+
+  const motions = Array.from(svg.querySelectorAll('animateMotion'));
+  const canControlMotion = typeof svg.pauseAnimations === 'function' &&
+    typeof svg.unpauseAnimations === 'function' &&
+    motions.length > 0 &&
+    motions.every(motion => typeof motion.beginElement === 'function');
+
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window) ||
+    !canControlMotion
+  ) {
+    section.classList.add('is-static');
+    return;
+  }
+
+  svg.pauseAnimations();
+  let hasStarted = false;
+  const observer = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      if (!hasStarted) {
+        motions.forEach(motion => motion.beginElement());
+        hasStarted = true;
+      }
+      svg.unpauseAnimations();
+      section.classList.add('is-active');
+      section.classList.remove('is-paused');
+    } else {
+      svg.pauseAnimations();
+      section.classList.remove('is-active');
+      section.classList.add('is-paused');
+    }
+  }, { threshold: 0.1 });
+
+  observer.observe(section);
+}
+
 export function initWordsInMotion() {
   const section = document.querySelector('#voice-note');
   if (!section) return;

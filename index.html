@@ -538,6 +538,75 @@
       The project required no heavy backend.
     </p>
   </section>
+  <section class="harness section-reveal" id="agent-harness" aria-labelledby="harness-title">
+    <header class="harness__header">
+      <p>09 / OCTOBER</p>
+      <div class="harness__rule" aria-hidden="true"></div>
+      <p>HARNESS &amp; ORCHESTRATION</p>
+    </header>
+
+    <div class="harness__intro">
+      <div>
+        <p class="harness__kicker">THE SYSTEM AROUND THE MODEL</p>
+        <h2 class="harness__title" id="harness-title">Make the<br />whole thing<br /><span>work.</span></h2>
+      </div>
+      <p class="harness__summary">
+        The focus widened from agents themselves to the harness around them:
+        how a task moves through context, tools, and a deliberate workflow.
+      </p>
+    </div>
+
+    <div class="harness__diagram-wrap">
+      <div class="harness__diagram-label">
+        <span>AGENT WORKFLOW / 01—04</span>
+        <span>INPUT → EXECUTION → RESULT</span>
+      </div>
+      <div class="harness__flow">
+        <svg class="harness__paths" viewBox="0 0 1000 220" preserveAspectRatio="none"
+          aria-hidden="true" focusable="false">
+          <path class="harness__path" d="M215 110C235 82 265 138 285 110" />
+          <path class="harness__path" d="M465 110C485 138 515 82 535 110" />
+          <path class="harness__path" d="M715 110C735 82 765 138 785 110" />
+          <circle class="harness__traveler" r="5">
+            <animateMotion begin="indefinite" dur="2.8s" repeatCount="indefinite"
+              path="M215 110C235 82 265 138 285 110" />
+          </circle>
+          <circle class="harness__traveler harness__traveler--second" r="5">
+            <animateMotion begin="indefinite" dur="3.2s" repeatCount="indefinite"
+              path="M465 110C485 138 515 82 535 110" />
+          </circle>
+          <circle class="harness__traveler harness__traveler--third" r="5">
+            <animateMotion begin="indefinite" dur="3s" repeatCount="indefinite"
+              path="M715 110C735 82 765 138 785 110" />
+          </circle>
+        </svg>
+
+        <ol class="harness__nodes">
+          <li class="harness__node">
+            <span class="harness__node-index">01</span>
+            <h3>Prompt</h3>
+            <p>Define the task</p>
+          </li>
+          <li class="harness__node">
+            <span class="harness__node-index">02</span>
+            <h3>Context</h3>
+            <p>Give it what matters</p>
+          </li>
+          <li class="harness__node">
+            <span class="harness__node-index">03</span>
+            <h3>Tool</h3>
+            <p>Let it take action</p>
+          </li>
+          <li class="harness__node">
+            <span class="harness__node-index">04</span>
+            <h3>Output</h3>
+            <p>Return a result</p>
+          </li>
+        </ol>
+      </div>
+      <p class="harness__note">A useful agent is more than a model call. The harness shapes what happens around it.</p>
+    </div>
+  </section>
   <script type="module" src="/src/main.js"></script>
 </body>
 

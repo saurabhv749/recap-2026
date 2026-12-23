@@ -9,6 +9,7 @@ import {
   initSectionReveal,
   initRepoInteractions,
   initAgentTerminal,
+  initHarnessFlow,
   initWordsInMotion
 } from './js/animations.js';
 import { initCEFRChart } from './js/charts.js';
@@ -52,6 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSectionReveal();
   initRepoInteractions();
   initAgentTerminal();
+  initHarnessFlow();
   initWordsInMotion();
   initCEFRChart();
 });
