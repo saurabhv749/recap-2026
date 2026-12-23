@@ -114,3 +114,25 @@ Feature [saurabhv749/supertonic3-voice-clone](https://github.com/saurabhv749/sup
 - Show forks and the three concise project highlights alongside the repository card.
 - Add a restrained pointer-driven 3D tilt on hover; disable it for reduced-motion preferences and non-hover/touch input.
 - Keep the story and stats responsive, keyboard accessible, and understandable without animation.
+
+---
+
+## 6. Four-Project Sprint - June–July
+
+**Selected Concept: Four-Card Bento Grid**
+
+Show four builds from the June–July stretch: Aura-TTS, Kalpana-256, bucket t2i, and Dreamlite LoRA Trainer.
+
+**Card content:**
+- Use a simple inline SVG icon, project title, and editable short-description template on each card.
+- Aura-TTS: Next.js text-to-speech API platform.
+- Kalpana-256: local ONNX text-to-image project; reserve a spec badge for CPU footprint and model size, to be filled with verified values.
+- bucket t2i: multi-resolution Stable Diffusion training repository.
+- Dreamlite LoRA Trainer: LoRA training tool.
+
+**Visual direction:**
+- Present the four projects in an asymmetric responsive bento grid, with distinct but coordinated cards.
+- Keep the section light with a cool pale-blue dominant background and restrained teal accents.
+- Use compact project-type labels and maintain clear contrast and readable text.
+- Stack cards on narrow screens.
+- Keep descriptions as editable placeholders until final project copy is supplied.
