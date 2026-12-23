@@ -208,3 +208,22 @@ Introduce Papertrail, a local-first AI tool that reads PDF bills and invoices, e
 - Continue the section with two clearly marked work-in-progress project cards:
   - **bank-statement-parser:** a universal bank-statement parser, following the invoice-parser approach.
   - **Accounting Buddy:** an AI-assisted balance sheet and income statement generator.
+
+---
+
+## 11. Dec & The Real Upgrade - December
+
+**Selected Concept: The Long Game**
+
+Close the year on the ongoing effort to build streams of income: marketing Papertrail, developing Agentic Studio as a work in progress, and actively looking for opportunities on Wellfound. Center hard work, focus, dedication, and patience without implying a finished outcome or inventing hours and metrics.
+
+**Effort to date:**
+- **Papertrail:** 600 marketing emails sent.
+- **Agentic Studio:** 3M tokens spent building and testing.
+
+**Visual and motion direction:**
+- Shift to a calm, spacious warm-neutral canvas as a deliberate year-end exhale.
+- Use a measured closing headline and a slow breathing focus circle labeled with the long-game mindset.
+- Highlight the 600-email and 3M-token efforts; show Papertrail marketing and Agentic Studio development as distinct, ongoing efforts and include the Wellfound opportunity search.
+- Animate the circle only while the section is visible; pause it off-screen and keep it still for reduced-motion preferences.
+- Keep all copy visible and stack the layout on narrow screens.

@@ -44,6 +44,11 @@
   to { opacity: 1; transform: translateY(0) rotate(0); }
 }
 
+@keyframes december-breathe {
+  0%, 100% { transform: scale(0.985); }
+  50% { transform: scale(1.015); }
+}
+
 @keyframes pulse {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.45; transform: scale(0.72); }
@@ -154,10 +159,21 @@
     transition: none;
   }
 
+  .december.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
   .papertrail__digit > span {
     opacity: 1;
     transform: none;
     animation: none !important;
+  }
+
+  .december__orbit {
+    animation: none !important;
+    transform: none;
   }
 }
 

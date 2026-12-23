@@ -495,3 +495,18 @@ export function initWordsInMotion() {
 
   observer.observe(section);
 }
+
+export function initDecemberBreath() {
+  const section = document.querySelector('#december');
+  if (
+    !section ||
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window)
+  ) return;
+
+  const observer = new IntersectionObserver(entries => {
+    section.classList.toggle('is-active', entries[0].isIntersecting);
+  }, { threshold: 0.18 });
+
+  observer.observe(section);
+}
