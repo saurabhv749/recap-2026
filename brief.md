@@ -92,3 +92,25 @@ Create a deliberate pacing shift after the language-learning vignette: a warm, s
 - Present the zero-notifications detail as a small typographic footer, not a dashboard metric.
 - On narrow screens, stack the story and illustration; retain the detail as a compact footer.
 - Respect reduced-motion preferences and keep all narrative text available without animation.
+
+---
+
+## 5. The Breakout Repo - May
+
+**Selected Concept: Monochrome Repository Card**
+
+Feature [saurabhv749/supertonic3-voice-clone](https://github.com/saurabhv749/supertonic3-voice-clone), the most-starred project and catalyst that helped me get hired.
+
+**Project details:**
+- 98 stars and 31 forks.
+- Trains voice styles from JSON files for the Supertone / supertonic-3 model.
+- Low GPU footprint: approximately 2.6 GB peak memory.
+- Typical training takes 6–30 minutes, depending on source voice and dataset size.
+- Supports single-speaker cloning and style extraction; accent or complex-prosody training may take longer.
+
+**Visual and interaction direction:**
+- Use a dark monochrome repo card with the repository owner/name, language, and outbound GitHub link.
+- Animate the star count from 0 to 98 when the section enters the viewport; show the final count immediately when reduced motion is preferred or viewport observation is unavailable.
+- Show forks and the three concise project highlights alongside the repository card.
+- Add a restrained pointer-driven 3D tilt on hover; disable it for reduced-motion preferences and non-hover/touch input.
+- Keep the story and stats responsive, keyboard accessible, and understandable without animation.

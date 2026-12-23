@@ -159,6 +159,65 @@ export function initSectionReveal() {
   elements.forEach(element => observer.observe(element));
 }
 
+export function initRepoInteractions() {
+  const section = document.querySelector('#breakout-repo');
+  const counter = section && section.querySelector('#repo-stars');
+  const card = section && section.querySelector('.repo__card');
+  if (!section || !counter || !card) return;
+
+  const target = Number(counter.dataset.count);
+  if (!Number.isFinite(target)) return;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finishCounter = () => {
+    counter.textContent = String(target);
+  };
+
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    finishCounter();
+  } else {
+    let frameId;
+    const duration = 1400;
+    const startCounter = () => {
+      const startTime = performance.now();
+      const tick = now => {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const easedProgress = 1 - (1 - progress) ** 3;
+        counter.textContent = String(Math.round(target * easedProgress));
+        if (progress < 1) {
+          frameId = requestAnimationFrame(tick);
+        }
+      };
+
+      frameId = requestAnimationFrame(tick);
+    };
+
+    const observer = new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) return;
+      startCounter();
+      observer.disconnect();
+    }, { threshold: 0.1 });
+    observer.observe(section);
+  }
+
+  if (reducedMotion || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+  card.addEventListener('pointermove', event => {
+    const bounds = card.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width;
+    const y = (event.clientY - bounds.top) / bounds.height;
+    const rotateY = (x - 0.5) * 5;
+    const rotateX = (0.5 - y) * 5;
+    card.style.setProperty('--repo-rotate-x', `${rotateX}deg`);
+    card.style.setProperty('--repo-rotate-y', `${rotateY}deg`);
+  });
+
+  card.addEventListener('pointerleave', () => {
+    card.style.setProperty('--repo-rotate-x', '0deg');
+    card.style.setProperty('--repo-rotate-y', '0deg');
+  });
+}
+
 export function initWordsInMotion() {
   const section = document.querySelector('#voice-note');
   if (!section) return;

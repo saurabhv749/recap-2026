@@ -76,6 +76,11 @@
   .village__line {
     stroke-dashoffset: 0;
   }
+
+  .repo__card {
+    transform: none;
+    transition: none;
+  }
 }
 
 @keyframes cefr-draw {

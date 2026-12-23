@@ -7,6 +7,7 @@ import {
   initHeroViewportAnimation,
   initParticleField,
   initSectionReveal,
+  initRepoInteractions,
   initWordsInMotion
 } from './js/animations.js';
 import { initCEFRChart } from './js/charts.js';
@@ -48,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroViewportAnimation();
   initParticleField();
   initSectionReveal();
+  initRepoInteractions();
   initWordsInMotion();
   initCEFRChart();
 });
