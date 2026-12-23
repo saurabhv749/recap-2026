@@ -62,6 +62,20 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+
+  .village.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .village__sun {
+    opacity: 1;
+  }
+
+  .village__line {
+    stroke-dashoffset: 0;
+  }
 }
 
 @keyframes cefr-draw {
@@ -84,4 +98,12 @@
 
 @keyframes voice-word-out {
   to { opacity: 0; transform: translateY(-10px); }
+}
+
+@keyframes village-sun-in {
+  to { opacity: 0.88; }
+}
+
+@keyframes village-line-in {
+  to { stroke-dashoffset: 0; }
 }

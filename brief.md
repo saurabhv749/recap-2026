@@ -65,3 +65,30 @@ These two goals represent the personal and professional growth pillars of 2026. 
 - Show a tooltip when a skill first reaches a new level; retain hover/focus tooltips on score points.
 - Use the sage, olive, violet, and cream light-section palette. Start line drawing and milestone walkthrough only when the chart enters the viewport.
 - After the chart, show a dark “work behind the numbers” vignette: rotate learning topics in order through six randomized grid cells and crossfade three personal notes. Pause both loops outside the viewport; show a static version for reduced motion.
+
+---
+
+## 4. Village Reset - April
+
+**Selected Concept: A Quiet Interlude**
+
+Create a deliberate pacing shift after the language-learning vignette: a warm, spacious pause before the next stretch of building and shipping.
+
+**Narrative:**
+- In April, I went back to my village for a deliberate pause before the next stretch of shipping.
+- The slower setting gave me room to think, but I lost momentum with my British English practice.
+- Keep the reflection honest and balanced: the visit was a reset, while language practice temporarily slipped.
+
+**On-page copy:**
+- Section marker: **04 / APRIL — A CHANGE OF PACE**
+- Title: **Village reset.**
+- Reflection: “In April, I went back to my village—a deliberate pause before the next stretch of shipping. There was room to think, but I lost momentum with my British English practice.”
+- Quiet detail: **“0 notifications. Space to think.”**
+
+**Visual and motion direction:**
+- Shift to a soft warm paper/stone background with restrained olive and earth-tone accents, maintaining the existing editorial typography and layout language.
+- Pair the copy with a minimalist SVG line illustration of village rooftops, trees, rolling hills, and a path.
+- Fade in the illustration gradually as the section enters view; reveal the sun and drawn lines in a slow sequence. Keep the movement quiet rather than celebratory.
+- Present the zero-notifications detail as a small typographic footer, not a dashboard metric.
+- On narrow screens, stack the story and illustration; retain the detail as a compact footer.
+- Respect reduced-motion preferences and keep all narrative text available without animation.
