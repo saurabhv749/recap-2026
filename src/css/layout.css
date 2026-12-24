@@ -5094,10 +5094,10 @@
 }
 
 .inner-shift__kicker,
-.inner-shift__side-header > span,
+.inner-shift__side-header>span,
 .inner-shift__quiet-group h4,
-.inner-shift__practice-group > span,
-.inner-shift__closing > span {
+.inner-shift__practice-group>span,
+.inner-shift__closing>span {
   font-family: "DM Mono", monospace;
   letter-spacing: 0.13em;
 }
@@ -5196,7 +5196,7 @@
   border-bottom: 1px solid var(--shift-line);
 }
 
-.inner-shift__side-header > span {
+.inner-shift__side-header>span {
   color: var(--shift-ink);
   font-size: 7px;
 }
@@ -5247,7 +5247,7 @@
   font-size: 11px;
 }
 
-.inner-shift__avoid-list li > span {
+.inner-shift__avoid-list li>span {
   position: relative;
   z-index: 1;
 }
@@ -5274,18 +5274,46 @@
   animation: inner-shift-strike 340ms ease-out both;
 }
 
-.inner-shift__quiet-group:nth-child(1) li:nth-child(1) path { animation-delay: 640ms; }
-.inner-shift__quiet-group:nth-child(1) li:nth-child(2) path { animation-delay: 810ms; }
-.inner-shift__quiet-group:nth-child(1) li:nth-child(3) path { animation-delay: 980ms; }
-.inner-shift__quiet-group:nth-child(1) li:nth-child(4) path { animation-delay: 1150ms; }
-.inner-shift__quiet-group:nth-child(2) li:nth-child(1) path { animation-delay: 1320ms; }
-.inner-shift__quiet-group:nth-child(2) li:nth-child(2) path { animation-delay: 1490ms; }
-.inner-shift__quiet-group:nth-child(3) li:nth-child(1) path { animation-delay: 1660ms; }
-.inner-shift__quiet-group:nth-child(3) li:nth-child(2) path { animation-delay: 1830ms; }
-.inner-shift__quiet-group:nth-child(3) li:nth-child(3) path { animation-delay: 2000ms; }
+.inner-shift__quiet-group:nth-child(1) li:nth-child(1) path {
+  animation-delay: 640ms;
+}
+
+.inner-shift__quiet-group:nth-child(1) li:nth-child(2) path {
+  animation-delay: 810ms;
+}
+
+.inner-shift__quiet-group:nth-child(1) li:nth-child(3) path {
+  animation-delay: 980ms;
+}
+
+.inner-shift__quiet-group:nth-child(1) li:nth-child(4) path {
+  animation-delay: 1150ms;
+}
+
+.inner-shift__quiet-group:nth-child(2) li:nth-child(1) path {
+  animation-delay: 1320ms;
+}
+
+.inner-shift__quiet-group:nth-child(2) li:nth-child(2) path {
+  animation-delay: 1490ms;
+}
+
+.inner-shift__quiet-group:nth-child(3) li:nth-child(1) path {
+  animation-delay: 1660ms;
+}
+
+.inner-shift__quiet-group:nth-child(3) li:nth-child(2) path {
+  animation-delay: 1830ms;
+}
+
+.inner-shift__quiet-group:nth-child(3) li:nth-child(3) path {
+  animation-delay: 2000ms;
+}
 
 @keyframes inner-shift-strike {
-  to { stroke-dashoffset: 0; }
+  to {
+    stroke-dashoffset: 0;
+  }
 }
 
 .inner-shift__practice-groups {
@@ -5306,7 +5334,7 @@
   border-bottom: 0;
 }
 
-.inner-shift__practice-group > span {
+.inner-shift__practice-group>span {
   width: 28px;
   height: 28px;
   display: grid;
@@ -5344,20 +5372,56 @@
   animation: inner-shift-quality-pop 430ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
-.inner-shift__practice-group:nth-child(1) li:nth-child(1) { animation-delay: 2.54s; }
-.inner-shift__practice-group:nth-child(1) li:nth-child(2) { animation-delay: 2.68s; }
-.inner-shift__practice-group:nth-child(1) li:nth-child(3) { animation-delay: 2.83s; }
-.inner-shift__practice-group:nth-child(2) li:nth-child(1) { animation-delay: 2.97s; }
-.inner-shift__practice-group:nth-child(2) li:nth-child(2) { animation-delay: 3.11s; }
-.inner-shift__practice-group:nth-child(2) li:nth-child(3) { animation-delay: 3.26s; }
-.inner-shift__practice-group:nth-child(3) li:nth-child(1) { animation-delay: 3.4s; }
-.inner-shift__practice-group:nth-child(3) li:nth-child(2) { animation-delay: 3.54s; }
-.inner-shift__practice-group:nth-child(3) li:nth-child(3) { animation-delay: 3.69s; }
-.inner-shift__practice-group:nth-child(3) li:nth-child(4) { animation-delay: 3.83s; }
+.inner-shift__practice-group:nth-child(1) li:nth-child(1) {
+  animation-delay: 2.54s;
+}
+
+.inner-shift__practice-group:nth-child(1) li:nth-child(2) {
+  animation-delay: 2.68s;
+}
+
+.inner-shift__practice-group:nth-child(1) li:nth-child(3) {
+  animation-delay: 2.83s;
+}
+
+.inner-shift__practice-group:nth-child(2) li:nth-child(1) {
+  animation-delay: 2.97s;
+}
+
+.inner-shift__practice-group:nth-child(2) li:nth-child(2) {
+  animation-delay: 3.11s;
+}
+
+.inner-shift__practice-group:nth-child(2) li:nth-child(3) {
+  animation-delay: 3.26s;
+}
+
+.inner-shift__practice-group:nth-child(3) li:nth-child(1) {
+  animation-delay: 3.4s;
+}
+
+.inner-shift__practice-group:nth-child(3) li:nth-child(2) {
+  animation-delay: 3.54s;
+}
+
+.inner-shift__practice-group:nth-child(3) li:nth-child(3) {
+  animation-delay: 3.69s;
+}
+
+.inner-shift__practice-group:nth-child(3) li:nth-child(4) {
+  animation-delay: 3.83s;
+}
 
 @keyframes inner-shift-quality-pop {
-  from { opacity: 0; transform: translateY(5px) scale(0.96); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(5px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .inner-shift__closing {
@@ -5372,7 +5436,7 @@
   border-top: 1px solid var(--shift-line);
 }
 
-.inner-shift__closing > span {
+.inner-shift__closing>span {
   color: var(--shift-muted);
   font-size: 7px;
 }
@@ -5466,6 +5530,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .inner-shift.is-ready .inner-shift__header,
   .inner-shift.is-ready .inner-shift__intro,
   .inner-shift.is-ready .inner-shift__side,
@@ -5484,5 +5549,365 @@
     animation: none;
     opacity: 1;
     transform: none;
+  }
+}
+
+.finale {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 24px;
+  overflow: hidden;
+  padding: clamp(24px, 4vw, 52px) max(24px, calc((100vw - 1180px) / 2));
+  background: #10161b;
+  color: #e7edf1;
+}
+
+.finale__grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(183, 202, 215, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(183, 202, 215, 0.15) 1px, transparent 1px);
+  background-size: 84px 84px;
+  opacity: 0;
+  transition: opacity 900ms ease;
+}
+
+.finale.is-visible .finale__grid {
+  opacity: 1;
+}
+
+.finale__meta,
+.finale__base {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  color: #98a7b1;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+}
+
+.finale__meta {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(183, 202, 215, 0.2);
+}
+
+.finale__content {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.finale__kicker {
+  margin: 0 0 10px;
+  color: #a9bac5;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+}
+
+.finale__year {
+  margin: 0;
+  color: #f0f3f4;
+  font-family: "Unbounded", "Arial Black", sans-serif;
+  font-size: clamp(6rem, 30vw, 30rem);
+  font-weight: 800;
+  line-height: 0.84;
+  letter-spacing: -0.13em;
+  -webkit-text-stroke: clamp(1.5px, 0.12vw, 3px) #e7edf1;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 12px 12px 0 rgba(33, 158, 188, 0.11);
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 900ms ease, transform 1000ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.finale.is-visible .finale__year {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 180ms;
+}
+
+.finale__signoff {
+  margin: 28px 0 0;
+  color: #aab6bd;
+  font-size: clamp(13px, 1.4vw, 16px);
+  line-height: 1.8;
+}
+
+.finale__signoff strong {
+  color: #f0f3f4;
+  font-weight: 600;
+}
+
+.finale__top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(183, 202, 215, 0.42);
+  color: #c5d0d6;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.finale__top-link span {
+  font-size: 14px;
+  transition: transform 180ms ease;
+}
+
+.finale__top-link:hover,
+.finale__top-link:focus-visible {
+  border-color: #edf2f4;
+  color: #fff;
+}
+
+.finale__top-link:hover span {
+  transform: translateY(-2px);
+}
+
+.finale__top-link:focus-visible {
+  outline: 1px solid #e7edf1;
+  outline-offset: 4px;
+}
+
+.finale__route {
+  --car-width: 88px;
+  position: relative;
+  width: min(100%, 980px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) 76px;
+  align-items: center;
+  gap: clamp(8px, 2vw, 22px);
+  padding: 10px 0 4px;
+}
+
+.finale__road-sign {
+  display: grid;
+  gap: 5px;
+  color: #aab8c0;
+  font-family: "DM Mono", monospace;
+  text-align: center;
+}
+
+.finale__road-sign strong {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.finale__road-sign span {
+  color: #72818b;
+  font-size: 6px;
+  letter-spacing: 0.1em;
+}
+
+.finale__road {
+  position: relative;
+  height: 66px;
+  overflow: hidden;
+  border-top: 1px solid rgba(183, 202, 215, 0.12);
+  border-bottom: 1px solid rgba(183, 202, 215, 0.3);
+}
+
+.finale__road::before {
+  position: absolute;
+  top: 37px;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, rgba(183, 202, 215, 0.42) 0 12px, transparent 12px 25px);
+  content: "";
+}
+
+.finale__road-runner {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform: translateX(0);
+}
+
+.finale__car {
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  width: var(--car-width);
+  height: auto;
+  overflow: visible;
+}
+
+.finale__car-body {
+  fill: #b7c4cb;
+  stroke: #e7edf1;
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.finale__car-window {
+  fill: #40515c;
+  stroke: #778994;
+  stroke-linejoin: round;
+  stroke-width: 1;
+}
+
+.finale__car-detail {
+  fill: none;
+  stroke: #63747e;
+  stroke-linecap: round;
+  stroke-width: 1.2;
+}
+
+.finale__car-light {
+  fill: #d7ddc9;
+  stroke: #e7edf1;
+  stroke-linejoin: round;
+  stroke-width: 0.8;
+}
+
+.finale__wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.finale__wheel circle:first-child {
+  fill: #11181d;
+  stroke: #9eacb4;
+  stroke-width: 1.5;
+}
+
+.finale__wheel circle:last-child {
+  fill: #aebac1;
+}
+
+.finale.is-visible .finale__road-runner {
+  animation: finale-car-drive 3.1s cubic-bezier(0.55, 0.02, 0.82, 0.4) 180ms both;
+}
+
+.finale.is-visible .finale__wheel {
+  animation: finale-wheel-spin 2.75s linear 520ms both;
+}
+
+@keyframes finale-car-drive {
+  0%, 12% { transform: translateX(0); }
+  100% { transform: translateX(calc(100% - var(--car-width))); }
+}
+
+@keyframes finale-wheel-spin {
+  to { transform: rotate(720deg); }
+}
+
+.finale__base {
+  padding-top: 14px;
+  border-top: 1px solid rgba(183, 202, 215, 0.2);
+  color: #73828c;
+  font-size: 7px;
+}
+
+.finale__base i {
+  color: #aab6bd;
+  font-style: normal;
+}
+
+@media (max-width: 650px) {
+  .finale {
+    gap: 18px;
+    padding: 24px 18px;
+  }
+
+  .finale__meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .finale__year {
+    font-size: clamp(6rem, 33vw, 12rem);
+  }
+
+  .finale__signoff {
+    margin-top: 22px;
+  }
+
+  .finale__top-link {
+    margin-top: 26px;
+  }
+
+  .finale__route {
+    --car-width: 58px;
+    grid-template-columns: 48px minmax(0, 1fr) 62px;
+    gap: 6px;
+  }
+
+  .finale__road-sign strong {
+    font-size: 9px;
+  }
+
+  .finale__road-sign span {
+    font-size: 5px;
+  }
+
+  .finale__road {
+    height: 58px;
+  }
+
+  .finale__road::before {
+    top: 33px;
+  }
+
+  .finale__base {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finale.section-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .finale__grid,
+  .finale__year,
+  .finale__top-link,
+  .finale__top-link span {
+    transition: none;
+  }
+
+  .finale__grid,
+  .finale.is-visible .finale__grid {
+    opacity: 1;
+  }
+
+  .finale__year,
+  .finale.is-visible .finale__year {
+    opacity: 1;
+    transform: none;
+  }
+
+  .finale__road-runner {
+    transform: translateX(calc(100% - var(--car-width)));
+  }
+
+  .finale.is-visible .finale__road-runner,
+  .finale.is-visible .finale__wheel {
+    animation: none;
   }
 }
