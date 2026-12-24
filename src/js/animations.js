@@ -544,3 +544,43 @@ export function initYoutubeRecap() {
   observer.observe(section);
   cards.forEach(card => observer.observe(card));
 }
+
+export function initInnerShift() {
+  const section = document.querySelector('#inner-shift');
+  if (!section) return;
+
+  const faceFeatures = section.querySelector('#inner-shift-face-features');
+  const faceMorph = section.querySelector('.inner-shift__face-morph');
+  const settleFace = () => {
+    if (faceFeatures && faceFeatures.dataset.elated) {
+      faceFeatures.setAttribute('d', faceFeatures.dataset.elated);
+    }
+  };
+  const startFaceMorph = () => {
+    if (faceMorph && typeof faceMorph.beginElement === 'function') {
+      faceMorph.beginElement();
+    } else {
+      settleFace();
+    }
+  };
+
+  if (
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    !('IntersectionObserver' in window)
+  ) {
+    section.classList.add('is-visible');
+    settleFace();
+    return;
+  }
+
+  section.classList.add('is-ready');
+  const observer = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting) return;
+
+    section.classList.add('is-visible');
+    startFaceMorph();
+    observer.disconnect();
+  }, { threshold: 0.28 });
+
+  observer.observe(section);
+}
