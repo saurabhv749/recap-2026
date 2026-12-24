@@ -30,6 +30,12 @@ This document outlines the design system, layout structure, animation strategy, 
 * Non-traditional grid system with intentional asymmetry, overlapping elements, floating badges, marquee ticker elements, and generous whitespace.
 * Non-traditional header (floating capsule navigation, live timestamp / status widget, sound toggle or interactive cursor) and non-traditional footer (immersive closing reflection, massive sign-off typography, secret easter egg interaction).
 
+### 1.4 Opening Site Loader
+* Start with a full-viewport near-black overlay, a restrained sage glow, and compact monospaced archive labels that echo the `R/26` identity.
+* Use one oversized editorial line — “A year, in motion.” — and a thin sage progress rule for a deliberate, quiet opening rather than a generic spinner.
+* Keep the loader visible for five seconds, prevent the document from scrolling during that time, then fade it away and restore scrolling.
+* Respect reduced-motion preferences by holding the progress indicator still and removing the exit transition; keep the five-second display duration consistent.
+
 ---
 
 ## 2. Storytelling Tone & Copywriting

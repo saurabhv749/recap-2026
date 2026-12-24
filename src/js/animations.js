@@ -133,7 +133,7 @@ export function initHeroViewportAnimation() {
     hero.classList.add('is-visible');
     initYearReveal();
     observer.disconnect();
-  }, { threshold: 0.08 });
+  }, { threshold: 0.1 });
 
   observer.observe(hero);
 }
@@ -154,7 +154,7 @@ export function initSectionReveal() {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.16 });
+  }, { threshold: 0.35 });
 
   elements.forEach(element => observer.observe(element));
 }

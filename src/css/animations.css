@@ -40,6 +40,10 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes site-loader-progress {
+  to { transform: scaleX(1); }
+}
+
 @keyframes papertrail-digit-in {
   to { opacity: 1; transform: translateY(0) rotate(0); }
 }
@@ -76,6 +80,15 @@
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+  }
+
+  .site-loader {
+    transition: none;
+  }
+
+  .site-loader__progress {
+    animation: none !important;
+    transform: scaleX(0.06);
   }
 
   .village.section-reveal {

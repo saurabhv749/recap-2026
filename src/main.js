@@ -107,17 +107,40 @@ async function loadData() {
   }
 }
 
+async function initSiteLoader() {
+  const loader = document.querySelector('#site-loader');
+  if (!loader) {
+    console.error('Site loader element was not found.');
+    document.documentElement.classList.remove('is-loading');
+    document.body.classList.remove('is-loading');
+    return;
+  }
+
+  loader.classList.add('is-active');
+  await new Promise(resolve => window.setTimeout(resolve, 3000));
+
+  loader.classList.add('is-exiting');
+  document.documentElement.classList.remove('is-loading');
+  document.body.classList.remove('is-loading');
+  window.setTimeout(() => {
+    loader.hidden = true;
+  }, 550);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   loadData();
-  initHeroViewportAnimation();
-  initParticleField();
-  initSectionReveal();
-  initRepoInteractions();
-  initAgentTerminal();
-  initHarnessFlow();
-  initWordsInMotion();
-  initDecemberBreath();
-  initYoutubeRecap();
-  initInnerShift();
-  initCEFRChart();
+  initSiteLoader().then(() => {
+    initHeroViewportAnimation();
+    initParticleField();
+    initSectionReveal();
+    initRepoInteractions();
+    initAgentTerminal();
+    initHarnessFlow();
+    initWordsInMotion();
+    initDecemberBreath();
+    initYoutubeRecap();
+    initInnerShift();
+    initCEFRChart();
+  });
+
 });
