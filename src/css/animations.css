@@ -361,3 +361,21 @@
     visibility: hidden;
   }
 }
+
+@keyframes youtube-recap-card-pop {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 32px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes youtube-graupel-fall {
+  to {
+    transform: translate3d(0, 260px, 0);
+  }
+}

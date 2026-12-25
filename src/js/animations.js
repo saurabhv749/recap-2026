@@ -177,7 +177,7 @@ export function initRepoInteractions() {
     finishCounter();
   } else {
     let frameId;
-    const duration = 1400;
+    const duration = 3000;
     const startCounter = () => {
       const startTime = performance.now();
       const tick = now => {
@@ -196,7 +196,7 @@ export function initRepoInteractions() {
       if (!entries[0].isIntersecting) return;
       startCounter();
       observer.disconnect();
-    }, { threshold: 0.1 });
+    }, { threshold: 0.25 });
     observer.observe(section);
   }
 
@@ -539,7 +539,7 @@ export function initYoutubeRecap() {
       card.classList.remove('is-pending');
       card.classList.add('is-entering');
     });
-  }, { threshold: 0.04 });
+  }, { threshold: 0.1 });
 
   observer.observe(section);
   cards.forEach(card => observer.observe(card));
