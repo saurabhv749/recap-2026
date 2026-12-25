@@ -6,6 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0a0a0a" />
   <title>2026 Year in Review // Recap</title>
+  <meta name="description"
+    content="Explore the 2026 Personal Year Review: an asymmetric web experience blending bold typography, custom SVG art, and fluid motion." />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="preload" href="/data/CEFR-Score.csv" as="fetch" crossorigin>
 </head>
 
 <body class="is-loading">
@@ -68,7 +72,8 @@
             <span class="resolution__label">MISSION</span>
             <h2>Master natural rhythm, and <br />Tone.</h2>
           </div>
-          <span class="resolution__status" aria-label="In progress">
+          <span class="resolution__status" aria-hidden="true">
+            <span class="sr-only">In progress</span>
             <span class="resolution__ring"></span>
           </span>
         </article>
@@ -79,8 +84,8 @@
             <span class="resolution__label">Goal</span>
             <h2>Build. Ship.<br />Get hired.</h2>
           </div>
-          <span class="resolution__status resolution__status--done" aria-label="Achieved">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
+          <span class="resolution__status resolution__status--done" role="status">
+            <svg viewBox="0 0 24 24">
               <path d="M5 12.5 9.2 17 19 7" />
             </svg>
           </span>

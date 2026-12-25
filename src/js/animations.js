@@ -1,4 +1,5 @@
-import { animate, scrambleText } from 'animejs';
+import { animate } from 'animejs/animation';
+import { scrambleText } from 'animejs/text';
 
 export function initYearReveal() {
   const year = document.querySelector('#year');

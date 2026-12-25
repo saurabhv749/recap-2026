@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap');
-
 :root {
   --ink: #0a0a0a;
   --surface: #141414;
@@ -10,4 +8,76 @@
   --yellow: #fff3b0;
   --cyan: #219ebc;
   --pink: #ff006e;
+}
+
+/* manrope-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/manrope-v23-latin-regular.woff2') format('woff2');
+}
+
+/* manrope-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/manrope-v23-latin-500.woff2') format('woff2');
+}
+
+/* manrope-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/manrope-v23-latin-600.woff2') format('woff2');
+}
+
+/* manrope-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/manrope-v23-latin-700.woff2') format('woff2');
+}
+
+/* dm-mono-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/dm-mono-v16-latin-regular.woff2') format('woff2');
+}
+
+/* dm-mono-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/dm-mono-v16-latin-500.woff2') format('woff2');
+}
+
+/* unbounded-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/unbounded-v12-latin-700.woff2') format('woff2');
+}
+
+/* unbounded-800 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/unbounded-v12-latin-800.woff2') format('woff2');
 }

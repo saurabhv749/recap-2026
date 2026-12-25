@@ -4681,7 +4681,7 @@
 
 .youtube-recap {
   --recap-ink: #1c2b3c;
-  --recap-muted: #637589;
+  --recap-muted: #495f79;
   --recap-line: rgba(67, 94, 122, 0.2);
   position: relative;
   isolation: isolate;
@@ -4734,9 +4734,9 @@
   gap: 16px;
   min-height: 36px;
   border-bottom: 1px solid var(--recap-line);
-  color: #64788c;
+  color: #526a81;
   font-family: "DM Mono", monospace;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.14em;
 }
 
@@ -4789,7 +4789,7 @@
   max-width: 380px;
   margin: 0 0 5px;
   color: var(--recap-muted);
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.75;
 }
 
@@ -4872,8 +4872,8 @@
   display: flex;
   justify-content: space-between;
   gap: 8px;
-  color: #718498;
-  font-size: 7px;
+  color: var(--recap-muted);
+  font-size: 9px;
   letter-spacing: 0.1em;
 }
 
@@ -4912,8 +4912,8 @@
   justify-content: space-between;
   align-items: baseline;
   gap: 16px;
-  color: #718498;
-  font-size: 8px;
+  /* color: #718498; */
+  font-size: 10px;
   letter-spacing: 0.12em;
 }
 
@@ -4921,7 +4921,7 @@
   margin: 0;
   color: var(--recap-muted);
   font-family: "Manrope", sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0;
 }
 
