@@ -7,9 +7,11 @@ const SERIES = [
 ];
 
 function levelFor(score) {
+  if (score >= 500) return 'C1 Advanced';
   if (score >= 400) return 'B2 Upper Intermediate';
-  if (score >= 300) return 'B1';
-  return 'Below B1';
+  if (score >= 300) return 'B1 Intermediate';
+  if (score >= 200) return 'A2 Elementary';
+  return 'Below A2';
 }
 
 function createSvgElement(name, attributes = {}) {
