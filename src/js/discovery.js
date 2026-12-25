@@ -151,7 +151,7 @@ async function renderGlobe(rows) {
       Math.abs(city.lon) <= 180
     )
     .sort((a, b) => b.active - a.active)
-    .slice(0, 60);
+  // .slice(0, 60);
 
   if (!cities.length) {
     throw new Error('City report contains no valid coordinates.');
@@ -163,7 +163,7 @@ async function renderGlobe(rows) {
     autoRotate: 0,
     style: {
       base: '#101c31',
-      dot: '#d7e5ee',
+      dot: '#5b747e',
       glow: '#c3e9fc',
       night: 0.65,
       dataColor: '#67cef3',
@@ -193,7 +193,7 @@ async function renderGlobe(rows) {
       lng: marker.lon,
       size: Math.min(0.024, 0.007 + Math.sqrt(marker.active) * 0.0020),
       color: markerIndex === index ? '#ffe0ad' : '#bdeafa',
-      shape: markerIndex === index ? 'diamond' : 'dot',
+      shape: markerIndex === index ? 'ring' : 'dot',
       title: `${marker.name} · ${marker.active.toLocaleString()} active users`
     })));
   }
@@ -226,7 +226,7 @@ async function renderGlobe(rows) {
     const observer = new IntersectionObserver(entries => {
       isVisible = entries[0].isIntersecting;
       updateRotation();
-    }, { threshold: 0.1 });
+    }, { threshold: 0.3 });
     observer.observe(document.querySelector('#discovery') || globe);
   }
 

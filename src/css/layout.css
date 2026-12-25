@@ -4088,24 +4088,6 @@
   color: var(--discovery-ink);
 }
 
-.discovery__snow {
-  position: absolute;
-  z-index: -1;
-  inset: -100px 0 0;
-  pointer-events: none;
-  opacity: 0.45;
-  background-image:
-    radial-gradient(1.5px 1.5px at 18px 30px, rgba(237, 246, 255, 0.72) 50%, transparent 100%),
-    radial-gradient(2px 2px at 70px 90px, rgba(210, 230, 250, 0.48) 50%, transparent 100%),
-    radial-gradient(1px 1px at 130px 50px, rgba(237, 246, 255, 0.62) 50%, transparent 100%);
-  background-size: 180px 160px, 240px 210px, 130px 120px;
-  background-position: 0 0, 40px 30px, 90px 70px;
-}
-
-.discovery.is-visible .discovery__snow {
-  animation: discovery-snowfall 22s linear infinite;
-}
-
 .discovery__header {
   position: relative;
   z-index: 1;
@@ -4333,6 +4315,7 @@
   height: 100%;
   display: block;
   border-radius: inherit;
+  transition: width 300ms ease-in;
   background: linear-gradient(90deg, #84bfdc, #c0e8f6);
   box-shadow: 0 0 10px rgba(151, 218, 243, 0.18);
 }
@@ -4423,14 +4406,15 @@
   aspect-ratio: 4 / 3;
   display: block;
   margin: 0 auto;
-  cursor: grab;
+  /* cursor: grab; */
+  cursor: crosshair !important;
   outline: none;
   touch-action: pan-y;
   user-select: none;
 }
 
 .discovery__globe:active {
-  cursor: grabbing;
+  cursor: crosshair !important;
 }
 
 .discovery__globe:focus-visible {
@@ -4440,12 +4424,12 @@
 
 .globedots-tooltip {
   z-index: 20;
-  padding: 7px 9px;
+  padding: 10px 9px;
   border: 1px solid rgba(192, 220, 239, 0.28);
   background: #eaf3f8;
   color: #1b2b3c;
   font-family: "DM Mono", monospace;
-  font-size: 8px;
+  font-size: 9px;
   line-height: 1.5;
 }
 
@@ -5804,12 +5788,21 @@
 }
 
 @keyframes finale-car-drive {
-  0%, 12% { transform: translateX(0); }
-  100% { transform: translateX(calc(100% - var(--car-width))); }
+
+  0%,
+  12% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(calc(100% - var(--car-width)));
+  }
 }
 
 @keyframes finale-wheel-spin {
-  to { transform: rotate(720deg); }
+  to {
+    transform: rotate(720deg);
+  }
 }
 
 .finale__base {
