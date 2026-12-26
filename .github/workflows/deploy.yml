@@ -1,4 +1,4 @@
-name: Build and Deploy Vite webpage
+name: Build and Deploy webpage
 
 on:
   push:
