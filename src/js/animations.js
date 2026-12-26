@@ -155,7 +155,7 @@ export function initSectionReveal() {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.35 });
+  }, { threshold: 0.15 });
 
   elements.forEach(element => observer.observe(element));
 }
