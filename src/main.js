@@ -65,4 +65,47 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.1 });
     observer.observe(discoverySection);
   }
+
+  // Add keyboard nav
+  const sections = Array.from(document.querySelectorAll("section"));
+
+  let currentIndex = 0;
+
+  function getClosestSectionIndex() {
+    let closestIdx = 0;
+    let minDistance = Infinity;
+
+    sections.forEach((section, idx) => {
+      const distance = Math.abs(section.getBoundingClientRect().top);
+      if (distance < minDistance) {
+        minDistance = distance;
+        closestIdx = idx;
+      }
+    });
+
+    return closestIdx;
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (!event.shiftKey) return;
+    if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+
+    // Ignore if the user is typing in a form control or editable area
+    const tag = event.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || event.target.isContentEditable) {
+      return;
+    }
+
+    event.preventDefault(); // Stops native page scrolling from fighting smooth jump
+
+    currentIndex = getClosestSectionIndex(); // section in view
+
+    if (event.key === "ArrowDown") {
+      currentIndex = Math.min(currentIndex + 1, sections.length - 1);
+    } else if (event.key === "ArrowUp") {
+      currentIndex = Math.max(currentIndex - 1, 0);
+    }
+
+    sections[currentIndex]?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 });
