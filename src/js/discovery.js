@@ -289,10 +289,11 @@ function parseCSV(text) {
 
 export async function loadData() {
   try {
+    const base = import.meta.env.BASE_URL;
     const [countryRes, cityRes, langRes] = await Promise.all([
-      fetch('/data/Country-clean.csv'),
-      fetch('/data/City-clean.csv'),
-      fetch('/data/Language-clean.csv')
+      fetch(`${base}data/Country-clean.csv`),
+      fetch(`${base}data/City-clean.csv`),
+      fetch(`${base}data/Language-clean.csv`)
     ]);
 
     for (const response of [countryRes, cityRes, langRes]) {

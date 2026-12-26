@@ -46,7 +46,8 @@ export async function initCEFRChart() {
 
   let rows;
   try {
-    const response = await fetch('/data/CEFR-Score.csv');
+    const base = import.meta.env.BASE_URL;
+    const response = await fetch(`${base}data/CEFR-Score.csv`);
     if (!response.ok) throw new Error(`CEFR data returned ${response.status}`);
     rows = parseScoreCSV(await response.text());
   } catch (error) {
